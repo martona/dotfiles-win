@@ -161,6 +161,14 @@
                 "tabTitle": "memini"
             },
             {
+                "commandline": "ssh.exe asustor.shetland-monster.ts.net",
+                "guid": "{f3631a55-4381-4623-a270-f60b1c6fb5c3}",
+                "icon": "C:\\Users\\Marton\\AppData\\Local\\wsl\\{26c022d2-383a-4ed7-88e5-c9df54065f50}\\shortcut.ico",
+                "name": "asustor.shetland-monster.ts.net (ssh)",
+                "suppressApplicationTitle": true,
+                "tabTitle": "asustor"
+            },
+            {
                 "commandline": "ssh.exe macstud.lan",
                 "guid": "{53314c8f-1810-4e04-a3a7-0cc9796ec9a6}",
                 "icon": "C:\\Users\\Marton\\AppData\\Local\\wsl\\{26c022d2-383a-4ed7-88e5-c9df54065f50}\\shortcut.ico",
